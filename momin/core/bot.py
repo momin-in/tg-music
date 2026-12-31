@@ -1,6 +1,6 @@
-# Copyright (c) 2025 MominmousX1025
+# Copyright (c) 2025 momin-in
 # Licensed under the MIT License.
-# This file is part of AnonXMusic
+# This file is part of tg-music
 
 
 import pyrogram
