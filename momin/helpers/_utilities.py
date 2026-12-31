@@ -115,7 +115,7 @@ class Utilities:
                     m.chat.id,
                     m.chat.title,
                     user.id if user else 0,
-                    user.mention if user else "Anonymous",
+                    user.mention if user else "Mominmous",
                 ),
             )
 

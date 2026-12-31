@@ -1,4 +1,4 @@
-# Copyright (c) 2025 AnonymousX1025
+# Copyright (c) 2025 MominmousX1025
 # Licensed under the MIT License.
 # This file is part of AnonXMusic
 
@@ -11,7 +11,7 @@ from momin import config, logger
 class Bot(pyrogram.Client):
     def __init__(self):
         super().__init__(
-            name="anony",
+            name="momin",
             api_id=config.API_ID,
             api_hash=config.API_HASH,
             bot_token=config.BOT_TOKEN,

@@ -58,4 +58,4 @@ async def _restart(_, m: types.Message):
     try: os.remove("log.txt")
     except Exception: pass
 
-    os.execl(sys.executable, sys.executable, "-m", "anony")
+    os.execl(sys.executable, sys.executable, "-m", "momin")
