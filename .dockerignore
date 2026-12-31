@@ -7,6 +7,6 @@ venv/
 cache/
 downloads/
 __pycache__/
-anony/cookies/*.txt
+momin/cookies/*.txt
 *.session
 *.session-journal
