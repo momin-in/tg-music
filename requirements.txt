@@ -1,0 +1,12 @@
+aiohttp
+kuricrypt
+kurigram
+ntgcalls
+pillow
+psutil
+py-tgcalls
+py-yt-search
+pymongo
+python-dotenv
+uvloop==0.23.0; sys_platform != 'win32'
+yt-dlp
