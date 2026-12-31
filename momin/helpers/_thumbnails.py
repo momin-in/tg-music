@@ -8,8 +8,8 @@ import aiohttp
 from PIL import (Image, ImageDraw, ImageEnhance,
                  ImageFilter, ImageFont, ImageOps)
 
-from anony import config
-from anony.helpers import Track
+from momin import config
+from momin.helpers import Track
 
 
 class Thumbnail:

@@ -79,7 +79,7 @@ class MongoDB:
         return bool(self.active_calls.get(chat_id, 0))
 
     async def get_admins(self, chat_id: int, reload: bool = False) -> list[int]:
-        from anony.helpers._admins import reload_admins
+        from momin.helpers._admins import reload_admins
 
         if chat_id not in self.admin_list or reload:
             self.admin_list[chat_id] = await reload_admins(chat_id)
@@ -129,7 +129,7 @@ class MongoDB:
         return num
 
     async def get_assistant(self, chat_id: int):
-        from anony import anon
+        from momin import anon
 
         if chat_id not in self.assistant:
             doc = await self.assistantdb.find_one({"_id": chat_id})

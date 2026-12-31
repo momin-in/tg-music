@@ -35,5 +35,5 @@
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/TG-music
+git clone https://github.com/momin-in/TG-music
 cd TG-music
