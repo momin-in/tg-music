@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/mominx.png" alt="MominX Music Bot" width="600">
+  <img src="https://avatars.githubusercontent.com/u/179140011?v=4&size=64" alt="MominX Music Bot" width="600">
 </p>
 
 <h1 align="center">🎵 MominX Music Bot</h1>
